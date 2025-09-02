@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lugar | Real Estate Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="logo">Lugar</div>
+        <nav class="menu" aria-label="Primary">
+          <a href="#home" class="menu__link is-active">Home</a>
+          <a href="#about" class="menu__link">About</a>
+          <a href="#projects" class="menu__link">Project</a>
+          <a href="#contact" class="menu__link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div
+          class="hero__media"
+          role="img"
+          aria-label="House preview image"
+        ></div>
+        <div class="container hero__content">
+          <h1 id="hero-title" class="hero__title">
+            A home is built with love and dreams
+          </h1>
+          <p class="hero__subtitle">
+            Real estate farm that makes your dreams true
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">Our projects</a>
+            <a class="btn btn--outline" href="#contact">Contact us</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div
+            class="about__media"
+            role="img"
+            aria-label="Team working in real estate"
+          ></div>
+          <div class="about__content">
+            <h2 id="about-title" class="section-title">
+              Award winning real estate company in Dubai
+            </h2>
+            <p class="muted">
+              Semper arcu mauris aliquam lacus. Massa erat vitae ultrices
+              pharetra scelerisque. Ipsum, turpis facilisis tempor pulvinar in
+              lobortis ornare magna.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat">
+                <div class="stat__label">Previous projects</div>
+                <div class="stat__value">34+</div>
+              </div>
+              <div class="stat">
+                <div class="stat__label">years experience</div>
+                <div class="stat__value">20y</div>
+              </div>
+              <div class="stat">
+                <div class="stat__label">Ongoing projects</div>
+                <div class="stat__value">12</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ongoing Projects -->
+      <section id="projects" class="projects" aria-labelledby="projects-title">
+        <div class="container projects__top">
+          <div>
+            <h2 id="projects-title" class="section-title">Ongoing projects</h2>
+            <p class="muted">
+              Turpis facilisis tempor pulvinar in lobortis ornare magna.
+            </p>
+          </div>
+          <div class="projects__arrows" aria-hidden="true">
+            <button class="arrow" aria-label="Previous"></button>
+            <button class="arrow arrow--right" aria-label="Next"></button>
+          </div>
+        </div>
+
+        <div class="projects__container">
+          <div class="projects__grid">
+            <article class="card">
+              <div
+                class="card__media"
+                style="background-image: url('assets/img/project-card1.jpg')"
+              ></div>
+              <div class="card__meta">
+                <h3 class="card__title">Vintage Villa</h3>
+                <div class="card__address">2715 Ash Dr. San Jose, Dubai</div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div
+                class="card__media"
+                style="background-image: url('assets/img/project-card2.jpg')"
+              ></div>
+              <div class="card__meta">
+                <h3 class="card__title">Tonga Villa</h3>
+                <div class="card__address">
+                  1901 Thornridge Cir. Shiloh 81063
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--large">
+              <div
+                class="card__media"
+                style="background-image: url('assets/img/project-card3.jpg')"
+              ></div>
+              <div class="card__meta">
+                <h3 class="card__title">Penthouse</h3>
+                <div class="card__address">2464 Royal Ln. Mesa, 45463</div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div
+                class="card__media"
+                style="background-image: url('assets/img/project-card4.jpg')"
+              ></div>
+              <div class="card__meta">
+                <h3 class="card__title">Smart city projecct</h3>
+                <div class="card__address">2715 Ash Dr. San Jose, Dubai</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial -->
+      <section class="testimonial" aria-labelledby="testimonial-title">
+        <div class="container testimonial__grid">
+          <div
+            class="testimonial__media"
+            role="img"
+            aria-label="Client portrait"
+          ></div>
+          <div class="testimonial__content">
+            <div class="testimonial__top">
+              <h2 id="testimonial-title" class="section-title center">
+                Few smiles and comment
+              </h2>
+              <p class="muted center">
+                Turpis facilisis tempor pulvinar in lobortis ornare magna.
+              </p>
+            </div>
+            <div class="quote">
+              <div class="quote__eyebrow">Dream house isn’t dream anymore</div>
+              <p class="quote__text">
+                Semper arcu mauris aliquam lacus. Massa erat vitae ultrices
+                pharetra scelerisque. Ipsum, turpis facilisis tempor pulvinar.
+              </p>
+              <div class="quote__person">
+                <div class="quote__role">Artist</div>
+                <div class="quote__name">Brooklyn Simmons</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div
+            class="contact__media"
+            role="img"
+            aria-label="Modern building"
+          ></div>
+          <div class="contact__content">
+            <h2 id="contact-title" class="section-title">Contact us</h2>
+            <p class="muted">
+              Turpis facilisis tempor pulvinar in lobortis ornare magna.
+            </p>
+
+            <form class="form" action="#" method="post">
+              <div class="form__row">
+                <label class="field">
+                  <input
+                    type="text"
+                    name="first_name"
+                    placeholder="First name"
+                  />
+                </label>
+                <label class="field">
+                  <input type="text" name="last_name" placeholder="Last name" />
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="field">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email address"
+                  />
+                </label>
+                <label class="field">
+                  <input type="tel" name="phone" placeholder="Phone number" />
+                </label>
+              </div>
+              <label class="field field--textarea">
+                <textarea
+                  name="description"
+                  placeholder="Description"
+                ></textarea>
+              </label>
+
+              <div class="contact__actions">
+                <button class="btn btn--primary" type="submit">
+                  Get a quote
+                </button>
+                <div class="contact__note">
+                  We don’t sell your email and spam
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="logo logo--dark">Lugar</div>
+          <div class="footer__item">
+            <span class="icon icon--location" aria-hidden="true"></span>
+            <address>2118 Thornridge Cir.<br />Dubai, UAE 35624</address>
+          </div>
+          <div class="footer__item">
+            <span class="icon icon--phone" aria-hidden="true"></span>
+            <a href="tel:+3341565356-9">+33 415 65356 - 9</a>
+          </div>
+          <div class="footer__item">
+            <span class="icon icon--mail" aria-hidden="true"></span>
+            <a href="mailto:contact@lugar.com">contact@lugar.com</a>
+          </div>
+        </div>
+
+        <nav class="footer__menu" aria-label="Quick links">
+          <h3 class="footer__title">Quick links</h3>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Project</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <nav class="footer__menu" aria-label="Legal links">
+          <h3 class="footer__title">Legal Links</h3>
+          <a href="#">Terms</a>
+          <a href="#">Conditions</a>
+          <a href="#">Policy</a>
+        </nav>
+
+        <nav class="footer__menu" aria-label="Social media">
+          <h3 class="footer__title">Social media</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">YouTube</a>
+          <a href="#">LinkedIn</a>
+        </nav>
+      </div>
+
+      <div class="container copyright">Copyright @ 2022 Lugar Inc.</div>
+    </footer>
+  </body>
+</html>
